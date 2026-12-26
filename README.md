@@ -13,12 +13,13 @@
 ![SVG](https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black)
 ![Browser](https://img.shields.io/badge/Browser_Based-333333?style=flat-square&logo=googlechrome&logoColor=white)
 
-A browser-based image conversion tool for converting images between popular formats, with adjustable export quality and live image previews.
+*A browser-based image conversion tool for converting images between popular formats, with adjustable export quality and live image previews.*
 
 ## Overview
 
-Image PRO Converter is a lightweight web application designed to make image conversion simple and accessible. It allows users to upload images, preview their dimensions and file size, choose an output format, and export the converted result directly from their browser.
-Built using JavaScript and the HTML Canvas API, the application performs image processing locally without requiring a dedicated backend.
+***Image PRO Converter*** i*s a lightweight web application designed to make image conversion simple and accessible. It allows users to upload images, preview their dimensions and file size, choose an output format, and export the converted result directly from their browser.*
+
+*Built using JavaScript and the HTML Canvas API, the application performs image processing locally without requiring a dedicated backend.*
 
 ## Features
 
@@ -39,7 +40,7 @@ Built using JavaScript and the HTML Canvas API, the application performs image p
 | PNG | Yes | Lossless image format |
 | SVG | Yes | SVG container with embedded raster image |
 
-Supported input includes common browser-readable image formats, including PNG, JPEG, WEBP, and SVG.
+*Supported input includes common browser-readable image formats, including PNG, JPEG, WEBP, and SVG.*
 
 ## Tech Stack
 
@@ -92,7 +93,7 @@ Image-PRO-Converter/
 
 3. Open `index.html` in your browser.
 
-You can also use a local development server.
+*You can also use a local development server.*
 
 ## How to Use
 
@@ -106,7 +107,7 @@ You can also use a local development server.
 
 ## How It Works
 
-Image PRO Converter uses native browser APIs to handle image processing.
+*Image PRO Converter uses native browser APIs to handle image processing.*
 
 - FileReader reads the uploaded image.
 - The HTML Image API loads the image for rendering.
@@ -114,7 +115,7 @@ Image PRO Converter uses native browser APIs to handle image processing.
 - Canvas `toDataURL()` exports the image in the selected format.
 - Blob creates downloadable SVG output.
 
-JPEG exports use a white background to handle transparent image areas.
+*JPEG exports use a white background to handle transparent image areas.*
 
 ## License
 
